@@ -1,1 +1,18 @@
-/* Add CSS Styling */
+.unique-one
+{
+    background-color: black;
+    color: white;
+}
+
+.unique-two
+{
+    background-color: yellow;
+}
+
+.unique-one,
+.unique-two
+{
+    font-size: 28px;
+    font-family: Helvetica, 'Times New Roman', 'sans-serif';
+}
+
